@@ -1,4 +1,3 @@
-# Library directory structure
 Every media file from database has to be inside user specified _"library"_ directory. When user picks that directory the application should create (hidden) `.pastelight` directory inside it. If it exists the application should pick it up and load the database from it.
 
 ## Media file path

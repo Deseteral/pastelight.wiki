@@ -1,5 +1,3 @@
-# Library management
-
 ## Import process
 Import is very simple and isolated task from sync process. It should allow user to pick new files to import, copy them into filesystem and spin up sync process that will pick up the changes.
 
