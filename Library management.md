@@ -10,7 +10,7 @@ Import is very simple and isolated task from sync process. It should allow user 
 ## Sync
 Preflight is fast and constantly running in background (or running at some interval). It's used to detect changes in the (filesystem) library. Preflight resolves with list of files that need to be processed.
 
-Processing is the resource heavy task. User should be notified that it is running and what is it's progress. Processing should only run when preflight is finished and detectes that there is work to be done.
+Processing is the resource heavy task. User should be notified that it is running and what is it's progress. Processing should only run when preflight is finished and detects that there is work to be done.
 
 ### Preflight
 Resolves with list of files that are:
